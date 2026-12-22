@@ -327,9 +327,9 @@ def create_sample_data():
         if not Teacher.query.first():
             # Sample Teachers
             teachers = [
-                {'name': 'Dr. Ahmed Mohamed','bluetooth': 'bluetooth_10121'},
-                {'name': 'Prof. Fatima Ali','bluetooth': 'bluetooth_10122'},
-                {'name': 'Dr. Hassan Ibrahim','bluetooth': 'bluetooth_10123'}
+                {'name': 'Teacher 1','bluetooth': 'bluetooth_10121'},
+                {'name': 'Teacher 2','bluetooth': 'bluetooth_10122'},
+                {'name': 'Teacher 3','bluetooth': 'bluetooth_10123'}
             ]
             for teacher in teachers:
                 new_teacher = Teacher(**teacher)
@@ -361,16 +361,16 @@ def create_sample_data():
                 db.session.add(new_class)
             
             students = [
-                {'student_code': '10121', 'name': 'محمد إدريس بخيت', 'year': 1},
-                {'student_code': '10122', 'name': 'سليمان ابراهيم نقد', 'year': 1},
-                {'student_code': '10123', 'name': 'حامد جمال حمودة', 'year': 1},
-                {'student_code': '10124', 'name': 'عكاشة حسن عبدالسلام', 'year': 1},
-                {'student_code': '10125', 'name': 'التجاني حاج موسى', 'year': 1},
-                {'student_code': '10126', 'name': 'المهدي حسين الصادق', 'year': 1},
-                {'student_code': '10127', 'name': 'ميرغني بشارة عوض السيد', 'year': 1},
-                {'student_code': '10128', 'name': 'بانقا كرار بانقا', 'year': 1},
-                {'student_code': '10129', 'name': 'ادروب حسين هداب', 'year': 1},
-                {'student_code': '10130', 'name': 'همد حامد اري', 'year': 1}
+                {'student_code': '10121', 'name': 'Student 1', 'year': 1},
+                {'student_code': '10122', 'name': 'Student 2', 'year': 1},
+                {'student_code': '10123', 'name': 'Student 3', 'year': 1},
+                {'student_code': '10124', 'name': 'Student 4', 'year': 1},
+                {'student_code': '10125', 'name': 'Student 5', 'year': 1},
+                {'student_code': '10126', 'name': 'Student 6', 'year': 1},
+                {'student_code': '10127', 'name': 'Student 7', 'year': 1},
+                {'student_code': '10128', 'name': 'Student 8', 'year': 1},
+                {'student_code': '10129', 'name': 'Student 9', 'year': 1},
+                {'student_code': '10130', 'name': 'Student 10', 'year': 1}
             ]
             for student_data in students:
                 new_student = Student(**student_data)

@@ -1,12 +1,8 @@
-import asyncio
-import aiohttp
-from aiohttp import web
 from flask import Flask, request, jsonify
 from flask_sqlalchemy import SQLAlchemy
 from sqlalchemy.orm import relationship
 from flask_marshmallow import Marshmallow
 from datetime import datetime, timedelta
-import threading
 import random
 import os
 from flask_cors import CORS, cross_origin
@@ -324,7 +320,7 @@ def delete_attendance(attendance_id):
         db.session.rollback()  # Rollback in case of an error
         return jsonify({"message": "An error occurred while deleting the attendance record.", "error": str(e)}), 500
 
-# Run Flask and BLE Scanning concurrently
+# Sample data and startup
 def create_sample_data():
     with app.app_context():
         # Add sample data only if the database is empty
